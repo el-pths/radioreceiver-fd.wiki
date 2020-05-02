@@ -26,6 +26,6 @@
 Я предлагаю использовать для программирования приёмника микроконтроллеры серии Atmega от компании Atmel с установленным загрузчиком от Arduino, в моём случае это отладочная плата Arduino Nano. Протокол передачи данных - I<sup>2</sup>C
 
 Содержание:
-* <a href=""></a>
-* <a href=""></a>
-* <a href=""></a>
+* <a href="https://github.com/el-pths/radioreceiver-fd/wiki/Аппаратная-часть,-подключение">Аппаратная часть, подключение</a>
+* <a href="https://github.com/el-pths/radioreceiver-fd/wiki/Работа-с-протоколом-I2C">Работа с протоколом I2C</a>
+* <a href="https://github.com/el-pths/radioreceiver-fd/wiki/Приём-FM-диапазона-на-Si4735">Приём FM диапазона на Si4735</a>
